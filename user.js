@@ -30,8 +30,8 @@ function postHTML(post) {
   return `
     <div class="post-card">
       <div class="post-card__container">
-        <div class="post__title">${post.title}</div>
-        <p class="post__body">${post.body}</p>
+        <div class="post__title">Post Title</div>
+        <p class="post__body">Post Body</p>
       </div>
     </div>
   `;
